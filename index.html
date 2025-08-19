@@ -1,0 +1,168 @@
+<!DOCTYPE HTML>
+<!--
+	Massively by HTML5 UP
+	html5up.net | @ajlkn
+	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
+-->
+<html>
+	<head>
+		<title>Emily Warren Portfolio</title>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+		<link rel="stylesheet" href="assets/css/main.css" />
+		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
+	</head>
+	<body class="is-preload">
+
+		<!-- Wrapper -->
+			<div id="wrapper" class="fade-in">
+
+				<!-- Intro -->
+					<div id="intro">
+						<h1>Emily Warren<br />
+						Portfolio</h1>
+						<p>Collection of data analysis and visualisation projects by <a href="https://linkedin.com/in/emily-warren-699805274">Emily Warren</a>, Mathematics & Statistics student at the University of Oxford. Well-versed in Python, SQL, Tableau and Excel.</p>
+						<ul class="actions">
+							<li><a href="#header" class="button icon solid solo fa-arrow-down scrolly">Continue</a></li>
+						</ul>
+					</div>
+
+				<!-- Header -->
+					<header id="header">
+						<a href="index.html" class="logo">Emily Warren</a>
+					</header>
+
+				<!-- Nav -->
+					<nav id="nav">
+						<ul class="links">
+							<li class="active"><a href="index.html">Projects</a></li>
+							</ul>
+						<ul class="icons">
+							<ul class="icons alt">
+								<li><a href="https://www.linkedin.com/in/emily-warren-699805274" class="icon brands alt fa-linkedin"><span class="label">LinkedIn</span></a></li>
+							</ul>
+					</nav>
+
+				<!-- Main -->
+					<div id="main">
+
+						<!-- Featured Post -->
+							<article class="post featured">
+								<header class="major">
+									<span class="subtitle">Python, SQL, Binance API, Tableau</span>
+									<h2>Crypto Volatility Dashboard</h2>
+									<p>I wanted to understand why cryptocurrencies are so volatile and what drives drastic price changes. To explore this, I built a dashboard showing price context, returns, and volatilities of three major currencies over the past year. I used python to define a function that takes symbol (currency) and time range inputs and queries the Binance OHLCV data. I also calculated daily returns using .pct_change(), and 7-day volatility using .std(). I used SQL to create a second table for use in the correlation heatmap, and Tableau to create the dashboard itself. It allows users to compare performance, understand factors that affect prices, and potentially make more informed investment decisions. During the project, I was blown away by how sensitive crypto markets are to US politics and news.</p>
+								</header>
+								<a href="https://public.tableau.com/views/CryptoDashboardADAETHBTC-contextvolatilitycorrelation/Dashboard1?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link" class="image fit"><div class='tableauPlaceholder' id='viz1755548299757' style='position: relative'><noscript><a href='#'><img alt='Dashboard 1 ' src='https:&#47;&#47;public.tableau.com&#47;static&#47;images&#47;Cr&#47;CryptoDashboardADAETHBTC-contextvolatilitycorrelation&#47;Dashboard1&#47;1_rss.png' style='border: none' /></a></noscript><object class='tableauViz'  style='display:none;'><param name='host_url' value='https%3A%2F%2Fpublic.tableau.com%2F' /> <param name='embed_code_version' value='3' /> <param name='site_root' value='' /><param name='name' value='CryptoDashboardADAETHBTC-contextvolatilitycorrelation&#47;Dashboard1' /><param name='tabs' value='no' /><param name='toolbar' value='yes' /><param name='static_image' value='https:&#47;&#47;public.tableau.com&#47;static&#47;images&#47;Cr&#47;CryptoDashboardADAETHBTC-contextvolatilitycorrelation&#47;Dashboard1&#47;1.png' /> <param name='animate_transition' value='yes' /><param name='display_static_image' value='yes' /><param name='display_spinner' value='yes' /><param name='display_overlay' value='yes' /><param name='display_count' value='yes' /><param name='language' value='en-GB' /></object></div>                <script type='text/javascript'>                    var divElement = document.getElementById('viz1755548299757');                    var vizElement = divElement.getElementsByTagName('object')[0];                    if ( divElement.offsetWidth > 800 ) { vizElement.style.minWidth='420px';vizElement.style.maxWidth='800px';vizElement.style.width='100%';vizElement.style.minHeight='587px';vizElement.style.maxHeight='887px';vizElement.style.height=(divElement.offsetWidth*0.75)+'px';} else if ( divElement.offsetWidth > 500 ) { vizElement.style.minWidth='420px';vizElement.style.maxWidth='650px';vizElement.style.width='100%';vizElement.style.minHeight='587px';vizElement.style.maxHeight='887px';vizElement.style.height=(divElement.offsetWidth*0.75)+'px';} else { vizElement.style.width='100%';vizElement.style.height='1377px';}                     var scriptElement = document.createElement('script');                    scriptElement.src = 'https://public.tableau.com/javascripts/api/viz_v1.js';                    vizElement.parentNode.insertBefore(scriptElement, vizElement);                </script>></a>
+							</article>
+
+						<!-- Posts -->
+							<section class="posts">
+								<article>
+									<header>
+										<span class="date">Tableau, Python</span>
+										<h2>Wiltshire Crime Dashboard</h2>
+									</header>
+									<a href="https://public.tableau.com/views/WiltshireCrimesDashboard/MapRepresentationofCrimesReportedtoWiltshirePolice0624-0625?:language=en-GB&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link" class="image fit"><img src="images/Map.png" alt="" /></a>
+									<p>Keen to learn about the types and distribution of crime in my local area, I decided to create a user-friendly viz that informs Wiltshire residents of the crime hotspots near them. This project involved 3 datasets, a spatial join in Python, a calculated field 'Zoom to Ward' in Tableau, and a link to deprivation deciles. This dashboard could help a user make decisions on where to buy a house or where to send their children to school. Please note only crimes reported to Wiltshire Police are included, for areas outside of Wiltshire the majority of crimes will not be shown.</p>
+									<ul class="actions special">
+										<li><a href="https://public.tableau.com/views/WiltshireCrimesDashboard/MapRepresentationofCrimesReportedtoWiltshirePolice0624-0625?:language=en-GB&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link" class="button">View Crime/Area Dashboard</a></li>
+									</ul>
+									<ul class="actions special">
+										<li><a href="https://public.tableau.com/shared/BXDWG449S?:display_count=n&:origin=viz_share_link" class="button">View Crime/Deprivation Dashboard</a></li>
+									</ul>
+								</article>
+								<article>
+									<header>
+										<span class="date">Python, Streamlit</span>
+										<h2>Stock Performance Forecasting App</h2>
+									</header>
+									<a href="https://stockinvestmentportfolioapp.streamlit.app" class="image fit"><img src="images/stock.jpg" alt="" /></a>
+									<p>Interactive real-time Streamlit app for portfolio analysis and prediction. Used yfinance and pandas to collect and process stock data, and NumPy for portfolio weighting. Applied 'RandomForest' and 'MultiOutput' regressors from scikit-learn to perform one-step-ahead and multi-step forecasting. Visualised results with Matplotlib, Plotly, and Streamlit. Checked accuracy of my forecasts with RMSE, and provided quarterly projections. This project demonstrates a practical, data-driven tool for people considering first time investment to visualise stock performance. (Note, if app has not been used in a while streamlit may take a minute to load)</p>
+									<ul class="actions special">
+										<li><a href="https://stockinvestmentportfolioapp.streamlit.app" class="button">View App (Project Outcome)</a></li>
+									</ul>
+									<ul class="actions special">
+										<li><a href="https://github.com/emilykatewarren/StockInvestmentPortfolioApp/blob/main/FinalStockApp.py" class="button">View Project Code</a></li>
+									</ul>
+								</article>
+								<article>
+									<header>
+										<span class="date">Python</span>
+										<h2>MLR and ANOVA Testing; Predicting MPG for Used Cars</h2>
+									</header>
+									<a href="https://github.com/emilykatewarren/MLR-AnovaHTML/blob/main/cars-mpg-mlr-anova.ipynb" class="image fit"><img src="images/cars.jpg" alt="" /></a>
+									<p>Performed EDA, Pearson correlation analysis, Multiple Linear Regression, and a custom ANOVA on a Kaggle vehicle mileage dataset using Python (statsmodels, SciPy, matplotlib, seaborn). Weight emerged as the strongest MLR predictor of MPG, while ANOVA highlighted horsepower as strongest. Discrepancies in volume’s significance between methods indicated multicollinearity and context-dependent predictive power.</p>
+									<ul class="actions special">
+										<li><a href="https://github.com/emilykatewarren/MLR-AnovaHTML/blob/main/cars-mpg-mlr-anova.ipynb" class="button">View Project</a></li>
+									</ul>
+								</article>
+								<article>
+									<header>
+										<span class="date">Python</span>
+										<h2>Orbital Elements Computational Maths Project</h2>
+									</header>
+									<a href="https://github.com/emilykatewarren/OrbitalElements/blob/main/OrbitalElements.ipynb" class="image fit"><img src="images/orbit.jpg" alt="" /></a>
+									<p>I began by defining a function to iteratively compute the eccentric anomaly of an orbit from the mean anomaly and eccentricity, achieving convergence within 4 iterations. I constructed rotation matrices using SymPy to transform orbital-plane coordinates to the reference plane, enabling daily position predictions for Mars. I compared my predictions to those from JPL Horizons data using Matplotlib, and calculated deviations with NumPy. I extended the method to Halley’s Comet, modelling and plotting its highly eccentric orbit and estimating the next date of closest approach to Earth.</p>
+									<ul class="actions special">
+										<li><a href="https://github.com/emilykatewarren/OrbitalElements/blob/main/OrbitalElements.ipynb" class="button">View Project Outcome</a></li>
+									</ul>
+									<ul class="actions special">
+										<li><a href="https://github.com/emilykatewarren/OrbitalElements/blob/main/ProjectBrief.pdf" class="button">View Project Brief</a></li>
+									</ul>
+								</article>
+								<article>
+									<header>
+										<span class="date">Python</span>
+										<h2>Pension Planning Computational Maths Project</h2>
+									</header>
+									<a href="https://github.com/emilykatewarren/PensionPlanning/blob/main/PensionPlanning.ipynb" class="image fit"><img src="images/pension.jpg" alt="" /></a>
+									<p>Developed a pension planning tool using NumPy to define a stochastic differential equation, Matplotlib for visualisation, and SciPy for root-finding. Simulated 100 000 sample investment paths over 20–40 years, analysed distributions of pension values, and calculated probabilities of reaching financial targets under different investment strategies. Determined minimum monthly contributions required for a 95% chance of comfortable retirement, showing the impact of growth rates, volatility, and compounding. I gained a useful insight into interaction between volatility and investment period.</p>
+									<ul class="actions special">
+										<li><a href="https://github.com/emilykatewarren/PensionPlanning/blob/main/PensionPlanning.ipynb" class="button">View Project Outcome</a></li>
+									</ul>
+									<ul class="actions special">
+										<li><a href="https://github.com/emilykatewarren/PensionPlanning/blob/main/ProjectBriefs.pdf" class="button">View Project Brief</a></li>
+									</ul>
+								</article>
+
+						<section class="split contact">
+							<section class="alt">
+								<h3>Location</h3>
+								<p>Salisbury, UK / Oxford, UK</p>
+							</section>
+							<section>
+								<h3>Phone</h3>
+								<p><a href="#">+44 7926 269592</a></p>
+							</section>
+							<section>
+								<h3>Email</h3>
+								<p><a href="#">emily.warren@merton.ox.ac.uk</a></p>
+							</section>
+							<section>
+								<h3>LinkedIn</h3>
+								<ul class="icons alt">
+									<li><a href="https://www.linkedin.com/in/emily-warren-699805274" class="icon brands alt fa-linkedin"><span class="label">LinkedIn</span></a></li>
+								</ul>
+							</section>
+						</section>
+					</footer>
+
+				<!-- Copyright -->
+					<div id="copyright">
+						<ul><li>&copy; Untitled</li><li>Design: <a href="https://html5up.net">HTML5 UP</a></li></ul>
+					</div>
+
+			</div>
+
+		<!-- Scripts -->
+			<script src="assets/js/jquery.min.js"></script>
+			<script src="assets/js/jquery.scrollex.min.js"></script>
+			<script src="assets/js/jquery.scrolly.min.js"></script>
+			<script src="assets/js/browser.min.js"></script>
+			<script src="assets/js/breakpoints.min.js"></script>
+			<script src="assets/js/util.js"></script>
+			<script src="assets/js/main.js"></script>
+
+	</body>
+</html>
